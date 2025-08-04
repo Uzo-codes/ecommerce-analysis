@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Sales Analysis
+#  E-Commerce Sales Analysis
 
 This project analyzes e-commerce sales data using Python and pandas to uncover insights like:
 -  Top customers by spending

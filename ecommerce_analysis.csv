@@ -1,0 +1,101 @@
+order_id,customer_name,product_name,order_amount,order_date,city,payment_method
+ORD1000,Ifeoma Eze,Headphones,18545,2023-01-01,Lagos,Bank Transfer
+ORD1001,Bola Johnson,Smartphone,132659,2023-01-02,Enugu,USSD
+ORD1002,Dayo Ade,Laptop,78530,2023-01-03,Ibadan,USSD
+ORD1003,Zainab Musa,Mouse,98557,2023-01-04,Port Harcourt,USSD
+ORD1004,Ifeoma Eze,Keyboard,66087,2023-01-05,Lagos,Cash on Delivery
+ORD1005,Kelechi Iheanacho,Keyboard,73840,2023-01-06,Lagos,Cash on Delivery
+ORD1006,Emeka Okafor,Monitor,123451,2023-01-07,Ibadan,Cash on Delivery
+ORD1007,Ifeoma Eze,Mouse,56005,2023-01-08,Port Harcourt,Card
+ORD1008,Dayo Ade,Camera,44353,2023-01-09,Port Harcourt,Bank Transfer
+ORD1009,Zainab Musa,Tablet,57733,2023-01-10,Enugu,Cash on Delivery
+ORD1010,Bola Johnson,Headphones,70318,2023-01-11,Port Harcourt,Bank Transfer
+ORD1011,Dayo Ade,Mouse,72172,2023-01-12,Port Harcourt,Bank Transfer
+ORD1012,Dayo Ade,Monitor,98264,2023-01-13,Port Harcourt,USSD
+ORD1013,Emeka Okafor,Tablet,31736,2023-01-14,Abuja,Card
+ORD1014,Tunde Alabi,Tablet,117859,2023-01-15,Enugu,Cash on Delivery
+ORD1015,Zainab Musa,Laptop,117181,2023-01-16,Lagos,USSD
+ORD1016,Chuka Nwosu,Tablet,136926,2023-01-17,Ibadan,USSD
+ORD1017,Dayo Ade,Camera,95084,2023-01-18,Lagos,Cash on Delivery
+ORD1018,Tunde Alabi,Keyboard,12392,2023-01-19,Enugu,Bank Transfer
+ORD1019,Chuka Nwosu,Monitor,60680,2023-01-20,Ibadan,USSD
+ORD1020,Zainab Musa,Tablet,55859,2023-01-21,Enugu,Bank Transfer
+ORD1021,Ada Obi,Laptop,130657,2023-01-22,Port Harcourt,Card
+ORD1022,Kelechi Iheanacho,Camera,75467,2023-01-23,Ibadan,Bank Transfer
+ORD1023,Tunde Alabi,Smartphone,103506,2023-01-24,Port Harcourt,Card
+ORD1024,Ngozi Okonjo,Keyboard,114751,2023-01-25,Lagos,Bank Transfer
+ORD1025,Ada Obi,Keyboard,123906,2023-01-26,Lagos,USSD
+ORD1026,Kelechi Iheanacho,Monitor,148760,2023-01-27,Ibadan,USSD
+ORD1027,Emeka Okafor,Keyboard,30342,2023-01-28,Ibadan,Card
+ORD1028,Ifeoma Eze,Tablet,111308,2023-01-29,Enugu,Cash on Delivery
+ORD1029,Bola Johnson,Laptop,111081,2023-01-30,Enugu,Card
+ORD1030,Ngozi Okonjo,Keyboard,94045,2023-01-31,Port Harcourt,Card
+ORD1031,Emeka Okafor,Keyboard,39698,2023-02-01,Ibadan,Bank Transfer
+ORD1032,Zainab Musa,Smartphone,115078,2023-02-02,Lagos,Bank Transfer
+ORD1033,Emeka Okafor,Smartphone,85623,2023-02-03,Enugu,Card
+ORD1034,Ifeoma Eze,Headphones,27671,2023-02-04,Enugu,USSD
+ORD1035,Zainab Musa,Camera,98384,2023-02-05,Lagos,Bank Transfer
+ORD1036,Ngozi Okonjo,Tablet,91202,2023-02-06,Enugu,Cash on Delivery
+ORD1037,Ifeoma Eze,Keyboard,56663,2023-02-07,Port Harcourt,Bank Transfer
+ORD1038,Chuka Nwosu,Mouse,20708,2023-02-08,Ibadan,Bank Transfer
+ORD1039,Bola Johnson,Keyboard,96906,2023-02-09,Lagos,Cash on Delivery
+ORD1040,Ngozi Okonjo,Laptop,54811,2023-02-10,Ibadan,Card
+ORD1041,Chuka Nwosu,Headphones,138883,2023-02-11,Enugu,Cash on Delivery
+ORD1042,Kelechi Iheanacho,Camera,61250,2023-02-12,Enugu,Card
+ORD1043,Ngozi Okonjo,Mouse,117547,2023-02-13,Lagos,Card
+ORD1044,Kelechi Iheanacho,Headphones,129249,2023-02-14,Port Harcourt,Card
+ORD1045,Zainab Musa,Monitor,39754,2023-02-15,Abuja,Cash on Delivery
+ORD1046,Chuka Nwosu,Camera,147483,2023-02-16,Lagos,Card
+ORD1047,Bola Johnson,Keyboard,138983,2023-02-17,Abuja,USSD
+ORD1048,Ifeoma Eze,Keyboard,144752,2023-02-18,Abuja,Cash on Delivery
+ORD1049,Dayo Ade,Camera,89896,2023-02-19,Port Harcourt,USSD
+ORD1050,Emeka Okafor,Keyboard,76295,2023-02-20,Abuja,Card
+ORD1051,Ada Obi,Tablet,105689,2023-02-21,Abuja,Bank Transfer
+ORD1052,Bola Johnson,Camera,16111,2023-02-22,Port Harcourt,Card
+ORD1053,Chuka Nwosu,Headphones,42504,2023-02-23,Abuja,USSD
+ORD1054,Dayo Ade,Camera,137874,2023-02-24,Abuja,USSD
+ORD1055,Bola Johnson,Mouse,13155,2023-02-25,Abuja,Cash on Delivery
+ORD1056,Chuka Nwosu,Keyboard,44384,2023-02-26,Lagos,Bank Transfer
+ORD1057,Tunde Alabi,Tablet,117561,2023-02-27,Lagos,Cash on Delivery
+ORD1058,Tunde Alabi,Tablet,52254,2023-02-28,Lagos,USSD
+ORD1059,Kelechi Iheanacho,Monitor,26918,2023-03-01,Port Harcourt,Card
+ORD1060,Bola Johnson,Headphones,90981,2023-03-02,Enugu,Bank Transfer
+ORD1061,Tunde Alabi,Smartphone,35306,2023-03-03,Abuja,Card
+ORD1062,Chuka Nwosu,Smartphone,51843,2023-03-04,Abuja,Card
+ORD1063,Kelechi Iheanacho,Camera,125975,2023-03-05,Port Harcourt,Bank Transfer
+ORD1064,Chuka Nwosu,Monitor,101601,2023-03-06,Abuja,Cash on Delivery
+ORD1065,Kelechi Iheanacho,Laptop,112512,2023-03-07,Lagos,Card
+ORD1066,Bola Johnson,Camera,116472,2023-03-08,Enugu,USSD
+ORD1067,Dayo Ade,Monitor,138121,2023-03-09,Ibadan,Card
+ORD1068,Ifeoma Eze,Headphones,108727,2023-03-10,Abuja,Bank Transfer
+ORD1069,Ngozi Okonjo,Headphones,117893,2023-03-11,Lagos,Bank Transfer
+ORD1070,Dayo Ade,Headphones,25932,2023-03-12,Ibadan,Bank Transfer
+ORD1071,Zainab Musa,Headphones,122796,2023-03-13,Enugu,Cash on Delivery
+ORD1072,Chuka Nwosu,Headphones,34855,2023-03-14,Ibadan,Card
+ORD1073,Zainab Musa,Monitor,12400,2023-03-15,Lagos,Cash on Delivery
+ORD1074,Dayo Ade,Monitor,122858,2023-03-16,Ibadan,Cash on Delivery
+ORD1075,Kelechi Iheanacho,Tablet,20151,2023-03-17,Port Harcourt,Bank Transfer
+ORD1076,Ngozi Okonjo,Mouse,71690,2023-03-18,Ibadan,Bank Transfer
+ORD1077,Ngozi Okonjo,Smartphone,9499,2023-03-19,Abuja,Cash on Delivery
+ORD1078,Ada Obi,Keyboard,11295,2023-03-20,Abuja,Card
+ORD1079,Ngozi Okonjo,Headphones,125885,2023-03-21,Port Harcourt,USSD
+ORD1080,Ifeoma Eze,Laptop,131071,2023-03-22,Lagos,Cash on Delivery
+ORD1081,Ngozi Okonjo,Keyboard,64040,2023-03-23,Abuja,Card
+ORD1082,Dayo Ade,Monitor,17183,2023-03-24,Enugu,Bank Transfer
+ORD1083,Ada Obi,Laptop,148946,2023-03-25,Abuja,Bank Transfer
+ORD1084,Dayo Ade,Laptop,121336,2023-03-26,Abuja,Card
+ORD1085,Dayo Ade,Laptop,37711,2023-03-27,Lagos,USSD
+ORD1086,Emeka Okafor,Tablet,10539,2023-03-28,Ibadan,Bank Transfer
+ORD1087,Ada Obi,Monitor,131063,2023-03-29,Abuja,Bank Transfer
+ORD1088,Dayo Ade,Laptop,138629,2023-03-30,Port Harcourt,Bank Transfer
+ORD1089,Emeka Okafor,Headphones,43360,2023-03-31,Ibadan,Card
+ORD1090,Emeka Okafor,Camera,138272,2023-04-01,Enugu,Cash on Delivery
+ORD1091,Ada Obi,Laptop,26357,2023-04-02,Lagos,Bank Transfer
+ORD1092,Zainab Musa,Tablet,124121,2023-04-03,Enugu,Cash on Delivery
+ORD1093,Kelechi Iheanacho,Keyboard,82505,2023-04-04,Ibadan,USSD
+ORD1094,Ifeoma Eze,Monitor,7869,2023-04-05,Ibadan,Bank Transfer
+ORD1095,Kelechi Iheanacho,Mouse,55108,2023-04-06,Ibadan,Bank Transfer
+ORD1096,Ngozi Okonjo,Tablet,117296,2023-04-07,Enugu,USSD
+ORD1097,Ifeoma Eze,Laptop,99179,2023-04-08,Ibadan,Bank Transfer
+ORD1098,Ngozi Okonjo,Monitor,95272,2023-04-09,Enugu,Cash on Delivery
+ORD1099,Dayo Ade,Camera,43467,2023-04-10,Ibadan,Card
